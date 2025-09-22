@@ -10,6 +10,7 @@ import (
 type PortfolioDAO struct {
 	Collection *mongo.Collection
 }
+//TESTING
 
 func (dao *PortfolioDAO) GetAllPortfolios(ctx context.Context) ([]map[string]interface{}, error) {
 	var results []map[string]interface{}
